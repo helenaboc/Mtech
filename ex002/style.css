@@ -1,0 +1,11 @@
+body {
+    background-image: repeating-radial-gradient(
+        circle at center, 
+        rgb(238, 209, 209) 0px,
+        rgb(191, 191, 233) 20px
+    );
+    text-align: center;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+}
